@@ -1,0 +1,21 @@
+# macOS
+.DS_Store
+
+# Build output
+Debug/
+Release/
+*.o
+*.d
+*.su
+*.cyclo
+*.elf
+*.bin
+*.hex
+*.map
+*.list
+
+# IDE files specific to this machine
+*.launch
+**/.settings/language.settings.xml
+.metadata/
+
